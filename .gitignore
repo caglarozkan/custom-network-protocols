@@ -1,0 +1,21 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Local credentials and generated data
+.env
+.env.*
+aes.key
+server.key
+server.crt
+received/
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
